@@ -1,6 +1,7 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Layout from "./layout";
 import AboutPage from "./pages/about/page";
+import ContactUs from "./pages/contact-us/page";
 import HomePage from "./pages/home/page";
 
 const router = createBrowserRouter([
@@ -16,16 +17,12 @@ const router = createBrowserRouter([
         path: "/about",
         element: <AboutPage />,
       },
+      {
+        path: "/contact-us",
+        element: <ContactUs />,
+      },
     ],
   },
-  // {
-  //   path: "/",
-  //   element: <HomePage />,
-  // },
-  // {
-  //   path: "/about",
-  //   element: <AboutPage />,
-  // },
 ]);
 
 export default function App() {
