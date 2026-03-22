@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { navigationLinks, type LinksType } from "./navigation-links";
+import { navigationLinks, type LinksType } from "../dashboard/navigation-links";
 
 function Header() {
   const links = useMemo<LinksType[]>(() => navigationLinks, []);

@@ -1,25 +1,43 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import Layout from "./layout";
-import AboutPage from "./pages/about/page";
-import ContactUs from "./pages/contact-us/page";
-import HomePage from "./pages/home/page";
+import DashboardLayout from "./layout/dashboard";
+import WebsiteLayout from "./layout/website";
+import AboutDashboardPage from "./pages/dashboard/about/page";
+import ContactUsDashboardPage from "./pages/dashboard/contact-us/page";
+import HomeDashboardPage from "./pages/dashboard/home/page";
+import HomePage from "./pages/website/home/page";
+import HotelPage from "./pages/website/hotel/page";
+
 
 const router = createBrowserRouter([
   {
-    path: "/",
-    element: <Layout />,
+    path: '/',
+    element: <WebsiteLayout />,
     children: [
       {
         path: "/",
         element: <HomePage />,
       },
       {
-        path: "/about",
-        element: <AboutPage />,
+        path: "/hotel",
+        element: <HotelPage />,
+      },
+    ],
+  },
+  {
+    path: "/dashboard",
+    element: <DashboardLayout />,
+    children: [
+      {
+        path: "/dashboard",
+        element: <HomeDashboardPage />,
       },
       {
-        path: "/contact-us",
-        element: <ContactUs />,
+        path: "/dashboard/about",
+        element: <AboutDashboardPage />,
+      },
+      {
+        path: "/dashboard/contact-us",
+        element: <ContactUsDashboardPage />,
       },
     ],
   },

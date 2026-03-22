@@ -8,16 +8,16 @@ export const navigationLinks: LinksType[] = [
   {
     key: "home",
     label: "home",
-    href: "/",
+    href: "/dashboard",
   },
   {
     key: "about",
     label: "About",
-    href: "/about",
+    href: "/dashboard/about",
   },
   {
     key: "contact-us",
     label: "Contact",
-    href: "/contact-us",
+    href: "/dashboard/contact-us",
   },
 ];

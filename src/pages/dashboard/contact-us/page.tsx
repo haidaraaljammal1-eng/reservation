@@ -1,7 +1,7 @@
 import { useState } from "react";
-import Dialog from "../../shared/dialog";
+import Dialog from "../../../shared/dialog";
 
-function ContactUs() {
+function ContactUsDashboardPage() {
   const [isDialogOpen, setIsDialogOpen] = useState<boolean>(false);
 
   return (
@@ -31,4 +31,4 @@ function ContactUs() {
   );
 }
 
-export default ContactUs;
+export default ContactUsDashboardPage;

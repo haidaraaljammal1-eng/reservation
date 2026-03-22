@@ -2,7 +2,7 @@ import { useState } from "react";
 import { CardsItems } from "./cards";
 import CardItem from "./components/card";
 
-function HomePage() {
+function HomeDashboardPage() {
   const [search, setSearch] = useState("");
 
   const filteredCards = CardsItems.filter((card) =>
@@ -44,4 +44,4 @@ function HomePage() {
   );
 }
 
-export default HomePage;
+export default HomeDashboardPage;

@@ -2,7 +2,7 @@ import { Outlet } from "react-router-dom";
 import Header from "./header";
 import Sidebar from "./sidebar";
 
-function Layout() {
+function DashboardLayout() {
   return (
     <div>
       <Header />
@@ -16,4 +16,4 @@ function Layout() {
   );
 }
 
-export default Layout;
+export default DashboardLayout;
