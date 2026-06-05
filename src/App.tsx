@@ -1,48 +1,22 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import DashboardLayout from "./layout/dashboard";
 import WebsiteLayout from "./layout/website";
-import AboutDashboardPage from "./pages/dashboard/about/page";
-import ContactUsDashboardPage from "./pages/dashboard/contact-us/page";
-import HomeDashboardPage from "./pages/dashboard/home/page";
-import HomePage from "./pages/website/home/page";
-import HotelPage from "./pages/website/hotel/page";
-
+import Homepage from "./pages/website/home/page";
+import Program from "./pages/website/program/page";
+import AboutUs from "./pages/website/About us/AboutUs";
+import Campus from "./pages/website/campus/campus";
 
 const router = createBrowserRouter([
   {
     path: '/',
-    element: <WebsiteLayout />,
-    children: [
-      {
-        path: "/",
-        element: <HomePage />,
-      },
-      {
-        path: "/hotel",
-        element: <HotelPage />,
-      },
-    ],
-  },
-  {
-    path: "/dashboard",
-    element: <DashboardLayout />,
-    children: [
-      {
-        path: "/dashboard",
-        element: <HomeDashboardPage />,
-      },
-      {
-        path: "/dashboard/about",
-        element: <AboutDashboardPage />,
-      },
-      {
-        path: "/dashboard/contact-us",
-        element: <ContactUsDashboardPage />,
-      },
-    ],
-  },
-]);
-
+    element: <WebsiteLayout></WebsiteLayout>,
+    children: [{ index: true, element:  <Homepage></Homepage> },
+    { path: "program", element: <Program></Program> },
+    {path: "about us", element: <AboutUs></AboutUs>},
+    {path: "campus", element: <Campus></Campus>},
+    {path: "testimonials", element: <div>Testimonials</div>},
+    ]
+  }
+])
 export default function App() {
-  return <RouterProvider router={router} />;
-}
+  return <RouterProvider router={router}></RouterProvider>
+};

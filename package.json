@@ -11,6 +11,12 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@iconify-react/fa-solid": "^1.0.2",
+    "@iconify-react/fa6-solid": "^1.0.2",
+    "@iconify/react": "^6.0.2",
+    "@mui/material": "^9.0.1",
     "@tailwindcss/vite": "^4.2.2",
     "react": "^19.2.4",
     "react-dom": "^19.2.4",

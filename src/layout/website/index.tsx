@@ -1,11 +1,12 @@
+
 import { Outlet } from "react-router-dom"
-import Header from "./header"
+import WebsiteHeader from "./header"
 
 function WebsiteLayout() {
   return (
-    <div className="max-w-7xl mx-auto">
-      <Header />
-      <Outlet />
+    <div>
+      <WebsiteHeader></WebsiteHeader>
+      <Outlet></Outlet>
     </div>
   )
 }
